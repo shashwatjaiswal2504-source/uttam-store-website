@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products &amp; Packages | Uttam Furniture, Electronics and Bartan Store</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container navbar-wrapper">
+            <a href="index.html" class="brand-text">UTTAM FURNITURE, ELECTRONICS &amp; BARTAN STORE</a>
+            <button type="button" id="menu-toggle" class="menu-toggle-btn">Menu</button>
+            <nav id="main-nav" class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="products.html" class="nav-link active-link">Products</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><button type="button" id="theme-toggle" class="theme-btn">Dark Mode</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <h1 class="page-title">Our Products &amp; Marriage Packages</h1>
+                <p class="page-subtitle">Filter by department below or inquire for custom workshop orders and bulk retailer rates.</p>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <div class="container">
+                <div class="filter-bar">
+                    <button type="button" class="filter-btn active-filter" data-category="all">All Products</button>
+                    <button type="button" class="filter-btn" data-category="electronics">Electronics</button>
+                    <button type="button" class="filter-btn" data-category="furniture">Furniture &amp; Mattresses</button>
+                    <button type="button" class="filter-btn" data-category="bartan">Bartan &amp; Kitchen</button>
+                    <button type="button" class="filter-btn" data-category="packages">Marriage &amp; Bulk</button>
+                </div>
+
+                <div class="products-grid" id="products-grid">
+                    <article class="product-card" data-category="electronics">
+                        <img src="prod-fridge.jpg" alt="Single and double door refrigerators" class="product-img">
+                        <div class="product-body">
+                            <span class="product-tag">Electronics</span>
+                            <h2 class="card-title">Refrigerators (Fridge)</h2>
+                            <p>Energy-efficient single door, double door, and deep freezers from authorized brands.</p>
+                            <p class="price-text">Starting at: 11000</p>
+                            <a href="contact.html" class="card-link">Ask Best Price &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="electronics">
+                        <img src="prod-tv.jpg" alt="Smart LED televisions in multiple screen sizes" class="product-img">
+                        <div class="product-body">
+                            <span class="product-tag">Electronics</span>
+                            <h2 class="card-title">LED &amp; Smart TVs</h2>
+                            <p>HD, Full HD, and 4K Smart TVs in 32-inch to 65-inch sizes with official warranty.</p>
+                            <p class="price-text">Starting at: 10000</p>
+                            <a href="contact.html" class="card-link">Ask Best Price &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="electronics">
+                        <img src="prod-washing.jpg" alt="Semi-automatic and fully automatic washing machines" class="product-img">
+                        <div class="product-body">
+                            <span class="product-tag">Electronics</span>
+                            <h2 class="card-title">Washing Machines</h2>
+                            <p>Semi-automatic and fully automatic top/front load washing machines for every family size.</p>
+                            <p class="price-text">Starting at: 7000</p>
+                            <a href="contact.html" class="card-link">Ask Best Price &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="electronics">
+                        <img src="prod-cooler.jpg" alt="Desert air coolers and ceiling fans" class="product-img">
+                        <div class="product-body">
+                            <span class="product-tag">Electronics</span>
+                            <h2 class="card-title">Coolers &amp; Ceiling Fans</h2>
+                            <p>High-air-delivery desert coolers, room coolers, ceiling fans, and pedestal fans.</p>
+                            <p class="price-text">Starting at: 2000</p>
+                            <a href="contact.html" class="card-link">Ask Best Price &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="electronics">
+                        <img src="prod-geyser.jpg" alt="Water geysers, microwave ovens, and air purifiers" class="product-img">
+                        <div class="product-body">
+                            <span class="product-tag">Electronics</span>
+                            <h2 class="card-title">Geysers, Ovens &amp; Air Purifiers</h2>
+                            <p>Instant and storage water geysers, microwave/OTG ovens, and HEPA air purifiers.</p>
+                            <p class="price-text">Starting at: 5000</p>
+                            <a href="contact.html" class="card-link">Ask Best Price &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="furniture">
+                        <img src="prod-bed.jpg" alt="Wooden double box bed crafted in our workshop" class="product-img">
+                        <div class="product-body">
+                            <span class="product-tag">Furniture</span>
+                            <h2 class="card-title">Beds &amp; Almirahs</h2>
+                            <p>Heavy wooden box beds (made in our backyard workshop) and steel/wooden almirahs.</p>
+                            <p class="price-text">Starting at: 8000</p>
+                            <a href="contact.html" class="card-link">Order Custom / Ready &rarr;</a>
+                        </div>
+                    </article>
+                    <article class="product-card" data-category="furniture">
+                        <img src="prod-mattress.jpg" alt="Orthopedic, foam, and spring mattresses" class="product-img">
+                        <div class="product-body">
+                            <span class="product-tag">Furniture</span>
+                            <h2 class="card-title">Mattresses (All Sizes)</h2>
+                            <p>Orthopedic, memory foam, coir, and spring mattresses in single, queen, and king sizes.</p>
+                            <p class="price-text">Starting at: 2000</p>
+                            <a href="contact.html" class="card-link">Ask Best Price &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="furniture">
+                        <img src="prod-sofa.jpg" alt="5-seater wooden and fabric sofa set with dining table" class="product-img">
+                        <div class="product-body">
+                            <span class="product-tag">Furniture</span>
+                            <h2 class="card-title">Sofa Sets &amp; Dining Tables</h2>
+                            <p>3+1+1 sofas, L-shape sofas, and 4/6-seater dining tables crafted to match your home.</p>
+                            <p class="price-text">Starting at: 8000</p>
+                            <a href="contact.html" class="card-link">Order Custom / Ready &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="furniture">
+                        <img src="prod-office-chair.jpg" alt="Office desks and revolving executive mesh office chairs" class="product-img">
+                        <div class="product-body">
+                            <span class="product-tag">Furniture</span>
+                            <h2 class="card-title">Office Desks &amp; All Office Chairs</h2>
+                            <p>Study/office desks plus all types of office chairs: revolving, executive, mesh, and visitor chairs.</p>
+                            <p class="price-text">Starting at:1500</p>
+                            
+                            <a href="contact.html" class="card-link">Ask Best Price &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="bartan">
+                        <img src="prod-marriage-bartan.jpg" alt="Complete stainless steel and brass marriage bartan set" class="product-img">
+                        <div class="product-body">
+                            <span class="product-tag">Bartan</span>
+                            <h2 class="card-title">Complete Marriage Bartan Sets</h2>
+                            <p>Full wedding utensil bundles including dinner sets, pressure cookers, kadhai, patila, and thalis.</p>
+                            <p class="price-text">Starting at: 4000</p>
+                            <a href="contact.html" class="card-link">Ask Package Rate &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="bartan">
+                        <img src="prod-bottles-tiffin.jpg" alt="Insulated stainless steel water bottles and lunch tiffins" class="product-img">
+                        <div class="product-body">
+                            <span class="product-tag">Bartan</span>
+                            <h2 class="card-title">Water Bottles, Tiffins &amp; Daily Bartan</h2>
+                            <p>Hot-and-cold steel water bottles, school/office tiffin boxes, cookware, and daily utensils.</p>
+                            <p class="price-text">Starting at: 1000</p>
+                            <a href="contact.html" class="card-link">Ask Best Price &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="packages">
+                        <img src="prod-combo.jpg" alt="All-in-one wedding combo and bulk retailer supply" class="product-img">
+                        <div class="product-body">
+                            <span class="product-tag">Marriage &amp; Bulk</span>
+                            <h2 class="card-title">All-In-One Wedding &amp; Retailer Deals</h2>
+                            <p>Custom wedding combo discounts (Furniture + Electronics + Bartan) and bulk dealer pricing for shops.</p>
+                            <p class="price-text">Custom Quote: 35000</p>
+                            <a href="contact.html" class="card-link">Request Quote &rarr;</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-block section-alt">
+            <div class="container">
+                <div class="section-heading-box">
+                    <h2 class="section-title">How You Can Shop With Us</h2>
+                    <p class="section-intro">Flexible options for individual buyers, wedding families, and local shopkeepers.</p>
+                </div>
+                <table class="hours-table">
+                    <thead>
+                        <tr>
+                            <th>Customer Type</th>
+                            <th>What You Can Buy</th>
+                            <th>Key Benefits</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Single-Item Family Buyer</td>
+                            <td>Any 1 item (Fridge, Bed, Mattress, Office Chair, Tiffin, etc.)</td>
+                            <td>Authorized brand warranty &amp; fair retail pricing</td>
+                        </tr>
+                        <tr>
+                            <td>Marriage / Wedding Package</td>
+                            <td>Complete Furniture + Electronics + Marriage Bartan bundle</td>
+                            <td>Single-stop convenience, custom workshop furniture &amp; combo savings</td>
+                        </tr>
+                        <tr>
+                            <td>Small Retailer / Shopkeeper</td>
+                            <td>Bulk quantities across Electronics, Furniture &amp; Bartan</td>
+                            <td>Direct area dealer wholesale rates &amp; steady stock supply</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <div class="sticky-cta-bar">
+        <a href="tel:+917651940977" class="sticky-cta-link">Call Store</a>
+        <a href="https://wa.me/917651940977" class="sticky-cta-link sticky-whatsapp">WhatsApp Inquiry</a>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h2 class="footer-heading">UTTAM FURNITURE, ELECTRONICS &amp; BARTAN STORE</h2>
+                    <p>Your one-stop mall in Sonbarsa Bazar, Gorakhpur for furniture, electronics, bartan, marriage packages, and bulk wholesale.</p>
+                </div>
+                <div>
+                    <h3 class="footer-subheading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Store &amp; Workshop</a></li>
+                        <li><a href="products.html">Products &amp; Packages</a></li>
+                        <li><a href="contact.html">Contact &amp; Location</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-subheading">Visit &amp; Connect</h3>
+                    <p>Sonbarsa Bazar, Gorakhpur District, Uttar Pradesh </p>
+                    <p>Phone: <a href="tel:+917651940977">+91 7651940977</a></p>
+                    <p>Hours: 9am - 8pm (Mon-Sat), 10am - 8pm (Sun)</p>
+                    <ul class="social-links">
+                        
+                        <li><a href="https://www.instagram.com/uttam_furniture_electronics?hvrq=MTdnb2RjY3Yxb2t5MQ==">Instagram</a></li>
+                        <li><a href="https://wa.me/917651940977">WhatsApp</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="footer-divider">
+               <div class="footer-bottom">
+                <p class="copyright-text">&copy; 2026 Uttam Furniture, Electronics and Bartan Store. All rights reserved.</p>
+                <p class="developer-credit">Website Designed &amp; Built by <strong>Shashwat Jaiswal</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

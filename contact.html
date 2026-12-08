@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact &amp; Location | Uttam Furniture, Electronics and Bartan Store</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container navbar-wrapper">
+            <a href="index.html" class="brand-text">UTTAM FURNITURE, ELECTRONICS &amp; BARTAN STORE</a>
+            <button type="button" id="menu-toggle" class="menu-toggle-btn">Menu</button>
+            <nav id="main-nav" class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="products.html" class="nav-link">Products</a></li>
+                    <li><a href="contact.html" class="nav-link active-link">Contact</a></li>
+                    <li><button type="button" id="theme-toggle" class="theme-btn">Dark Mode</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <h1 class="page-title">Contact Us &amp; Visit Our Store</h1>
+                <p class="page-subtitle">Call, WhatsApp, or send your product list for marriage packages, single items, or bulk orders.</p>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-lg-5">
+                        <div class="info-card">
+                            <h2 class="section-title">Store Address &amp; Direct Contact</h2>
+                            <p><strong>Store Name:</strong> Uttam Furniture, Electronics and Bartan Store</p>
+                            <p><strong>Location:</strong> Sonbarsa Bazar, Gorakhpur District, Uttar Pradesh</p>
+                            <p><strong>Phone:</strong> <a href="tel:+917651940977">+91 7651940977</a></p>
+                            <p><strong>WhatsApp:</strong> <a href="https://wa.me/917651940977">+91 7651940977</a></p>
+                            <p><strong>Email:</strong> <a href="mailto:hustlershashwat04@gmail.com">hustlershashwat04@gmail.com</a></p>
+                            <p><strong>Opening Hours:</strong> Monday - Saturday: 9:00 AM - 8:00 PM, Sunday: 10:00 AM - 8:00 PM</p>
+                            <hr>
+                            <h3 class="card-title">Directions</h3>
+                            <p>Located in the main market area of Sonbarsa Bazar, easily accessible from Gorakhpur and nearby districts.</p>
+                            <a href="https://www.google.com/maps/search/?api=1&amp;query=Uttam+Furniture%2C+Electronics+and+Bartan+Store%2C+Sonbarsa+Bazar%2C+Gorakhpur%2C+Uttar+Pradesh" class="btn-primary-cta" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-7 hero-image-col">
+                        <div class="info-card">
+                            <h2 class="section-title">Send a Product or Package Inquiry</h2>
+                            <p>Fill out your details below. Submitting will open your email client with your inquiry ready to send (or you can replace the form action with your Formspree/Google Form URL).</p>
+
+                            <form id="contact-form" action="mailto:hustlershashwat04@gmail.com" method="post" enctype="text/plain">
+                                <div class="form-group">
+                                    <label for="customer-name" class="form-label">Your Full Name *</label>
+                                    <input type="text" id="customer-name" name="customerName" class="form-input" minlength="2" maxlength="60" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="customer-phone" class="form-label">Phone / WhatsApp Number *</label>
+                                    <input type="text" id="customer-phone" name="customerPhone" class="form-input" minlength="10" maxlength="15" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="customer-email" class="form-label">Email Address (Optional)</label>
+                                    <input type="email" id="customer-email" name="customerEmail" class="form-input">
+                                </div>
+                                <div class="form-group">
+                                    <label for="item-count" class="form-label">Approximate Number of Items Needed</label>
+                                    <input type="number" id="item-count" name="itemCount" class="form-input" value="1">
+                                </div>
+
+                                <div class="form-group">
+                                    <span class="form-label">Inquiry Type *</span>
+                                    <div class="choice-group">
+                                        <label class="choice-label"><input type="radio" name="inquiryType" value="Single Item" checked> Single Item</label>
+                                        <label class="choice-label"><input type="radio" name="inquiryType" value="Marriage Package"> Marriage Package</label>
+                                        <label class="choice-label"><input type="radio" name="inquiryType" value="Retailer Bulk Order"> Retailer Bulk Order</label>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <span class="form-label">Departments Interested In</span>
+                                    <div class="choice-group">
+                                        <label class="choice-label"><input type="checkbox" name="dept" value="Electronics"> Electronics</label>
+                                        <label class="choice-label"><input type="checkbox" name="dept" value="Furniture & Mattresses"> Furniture &amp; Mattresses</label>
+                                        <label class="choice-label"><input type="checkbox" name="dept" value="Bartan"> Bartan</label>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="item-notes" class="form-label">Items You Are Looking For *</label>
+                                    <input type="text" id="item-notes" name="itemNotes" class="form-input" minlength="4" maxlength="200" required>
+                                </div>
+
+                                <button type="submit" class="btn-primary-cta">Send Inquiry</button>
+                                <p id="form-feedback" class="form-feedback"></p>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="sticky-cta-bar">
+        <a href="tel:+917651940977" class="sticky-cta-link">Call Store</a>
+        <a href="https://wa.me/917651940977" class="sticky-cta-link sticky-whatsapp">WhatsApp Inquiry</a>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h2 class="footer-heading">UTTAM FURNITURE, ELECTRONICS &amp; BARTAN STORE</h2>
+                    <p>Your one-stop mall in Sonbarsa Bazar, Gorakhpur for furniture, electronics, bartan, marriage packages, and bulk wholesale.</p>
+                </div>
+                <div>
+                    <h3 class="footer-subheading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Store &amp; Workshop</a></li>
+                        <li><a href="products.html">Products &amp; Packages</a></li>
+                        <li><a href="contact.html">Contact &amp; Location</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-subheading">Visit &amp; Connect</h3>
+                    <p>Sonbarsa Bazar, Gorakhpur District, Uttar Pradesh </p>
+                    <p>Phone: <a href="tel:+917651940977">+91 7651940977</a></p>
+                    <p>Hours: 9am - 8pm (Mon-Sat), 10am - 8pm (Sun)</p>
+                    <ul class="social-links">
+                        
+                        <li><a href="https://www.instagram.com/uttam_furniture_electronics?hvrq=MTdnb2RjY3Yxb2t5MQ==">Instagram</a></li>
+                        <li><a href="https://wa.me/917651940977">WhatsApp</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="footer-divider">
+               <div class="footer-bottom">
+                <p class="copyright-text">&copy; 2026 Uttam Furniture, Electronics and Bartan Store. All rights reserved.</p>
+                <p class="developer-credit">Website Designed &amp; Built by <strong>Shashwat Jaiswal</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
